@@ -34,6 +34,9 @@ def check(path):
         for key in ('region', 'name', 'desc'):
             if not isinstance(p.get(key), str) or not p[key].strip():
                 problems.append(f'{label}: {key} 가 비어 있거나 없음')
+        if isinstance(p.get('region'), str) and p['region'].strip() and p['region'] not in data['regions']:
+            # the app only shows places whose region has a button, so a typo hides the place
+            problems.append(f'{label}: region 「{p["region"]}」 가 regions 목록에 없음 (목록: {", ".join(data["regions"])})')
         if not isinstance(p.get('indoor'), bool):
             problems.append(f'{label}: indoor 가 true/false 가 아님 ({json.dumps(p.get("indoor"), ensure_ascii=False)})')
         if not isinstance(p.get('image'), str) or not p['image']:
