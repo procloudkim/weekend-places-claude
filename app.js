@@ -32,6 +32,11 @@ function show(region, places) {
 function card(p) {
   const el = document.createElement('article');
   el.className = 'card';
+  const img = document.createElement('img');
+  img.src = p.image;
+  img.alt = `${p.name} 사진`;
+  img.loading = 'lazy';
+  img.addEventListener('error', () => img.remove()); // a broken photo should not leave an empty box
   const kind = document.createElement('span');
   kind.className = 'kind';
   kind.textContent = p.kind;
@@ -44,6 +49,6 @@ function card(p) {
   link.target = '_blank';
   link.rel = 'noopener';
   link.textContent = '자세히 보기';
-  el.append(kind, name, desc, link);
+  el.append(img, kind, name, desc, link);
   return el;
 }
