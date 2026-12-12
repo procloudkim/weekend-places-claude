@@ -21,6 +21,12 @@
     { "region": "경주", "name": "동궁과 월지", "desc": "야경이 아름다운 신라 궁궐 연못", "kind": "heritage", "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d772b34c-c781-4385-815d-34653b506ea8" },
     { "region": "경주", "name": "국립경주박물관", "desc": "신라 유물을 모아 둔 국립 박물관", "kind": "museum", "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EC%A3%BC%EC%8B%9C" },
     { "region": "경주", "name": "양동마을", "desc": "세계유산인 조선 양반 마을", "kind": "heritage", "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EC%A3%BC_%EC%96%91%EB%8F%99%EB%A7%88%EC%9D%84" },
-    { "region": "경주", "name": "토함산", "desc": "석굴암이 있는 경주 동쪽 산", "kind": "mountain", "source": "https://ko.wikipedia.org/wiki/%ED%86%A0%ED%95%A8%EC%82%B0" }
+    { "region": "경주", "name": "토함산", "desc": "석굴암이 있는 경주 동쪽 산", "kind": "mountain", "source": "https://ko.wikipedia.org/wiki/%ED%86%A0%ED%95%A8%EC%82%B0" },
+    { "region": "제주", "name": "한라산", "desc": "백록담이 있는 남한에서 가장 높은 산", "kind": "mountain", "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=fbfe94de-7a9e-4666-b6c5-3033484c026d" },
+    { "region": "제주", "name": "성산일출봉", "desc": "바다에서 솟은 일출 명소 화산", "kind": "mountain", "source": "https://ko.wikipedia.org/wiki/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD" },
+    { "region": "제주", "name": "만장굴", "desc": "세계자연유산인 거대한 용암 동굴", "kind": "heritage", "source": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC_%EA%B9%80%EB%85%95%EA%B5%B4%EA%B3%BC_%EB%A7%8C%EC%9E%A5%EA%B5%B4" },
+    { "region": "제주", "name": "협재해수욕장", "desc": "비양도가 보이는 맑은 서쪽 바다", "kind": "beach", "source": "https://ko.wikipedia.org/wiki/%ED%98%91%EC%9E%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" },
+    { "region": "제주", "name": "천지연폭포", "desc": "서귀포의 대표 폭포", "kind": "heritage", "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=fbfe94de-7a9e-4666-b6c5-3033484c026d" },
+    { "region": "제주", "name": "국립제주박물관", "desc": "제주의 역사와 문화를 보는 박물관", "kind": "museum", "source": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC%EA%B5%B0" }
   ]
 }
